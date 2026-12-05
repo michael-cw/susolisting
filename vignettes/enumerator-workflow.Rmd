@@ -22,7 +22,7 @@ The **Survey Solutions Listing Application** (`susolisting`) enables desk enumer
 The application supports two satellite imagery providers:
 
 - **Google Maps (`provider = "google"`, default)**: Uses `googleway` to render Google Satellite imagery.
-- **Vantor / Maxar Vivid Mosaic (`provider = "vantor"` or `"maxar"`)**: Uses `leaflet` and [`vantorr`](https://github.com/michael-cw/vantorr) to stream high-resolution (30 cm Standard or 15 cm Advanced) OGC WMTS/WMS satellite basemaps and optional seamline cutlines.
+- **Vantor / Maxar Vivid Mosaic (`provider = "vantor"` or `"maxar"`)**: Uses `leaflet` and [`vantorr`](https://CRAN.R-project.org/package=vantorr) to stream high-resolution (30 cm Standard or 15 cm Advanced) OGC WMTS/WMS satellite basemaps and optional seamline cutlines.
 
 ---
 

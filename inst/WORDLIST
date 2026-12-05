@@ -4,6 +4,7 @@ CAPI
 Dropdown
 EAs
 EPSG
+FCV
 GRTS
 GraphQL
 JS
@@ -38,3 +39,4 @@ rfloor
 seamline
 spsurvey
 subfolder
+truthing

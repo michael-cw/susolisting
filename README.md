@@ -19,7 +19,7 @@ implementation through [Survey
 Solutions](https://docs.mysurvey.solutions/). This application provides
 valuable tools for enumerating and extracting survey units, for hard to
 reach populations and Fragility, Conflict, and Violence (FCV) settings,
-where field activitities should be limited as far as possible. Beyond
+where field activities should be limited as far as possible. Beyond
 this, the application can also be used for ground-truthing of building
 footprints.
 
@@ -31,9 +31,9 @@ footprints.
     application](https://github.com/michael-cw/susogrdframe)), you can
     identify and enumerate all visible buildings within specified
     boundaries on Google Maps via
-    [`googleway`](https://cran.r-project.org/package=googleway) or
+    [`googleway`](https://CRAN.R-project.org/package=googleway) or
     Vantor (Maxar) satellite imagery via
-    [`vantorr`](https://cran.r-project.org/package=vantorr). When saving
+    [`vantorr`](https://CRAN.R-project.org/package=vantorr). When saving
     an area, a spatial grid coverage check (`n_grid = 10L` by default)
     computes the percentage of the polygon covered by building markers
     and flags low-coverage areas (`< 20%`).
@@ -91,8 +91,8 @@ when using `provider = "vantor"`.
 install.packages("devtools")
 ```
 
-4.  Install `vantorr` and `susolisting` from GitHub (CRAN dependencies
-    including `SurveySolutionsAPIv2` are installed automatically):
+4.  Install `susolisting` from GitHub (CRAN dependencies including
+    `vantorr` and `SurveySolutionsAPIv2` are installed automatically):
 
 ``` r
 devtools::install_github("michael-cw/susolisting")
