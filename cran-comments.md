@@ -1,6 +1,7 @@
 ## Test environments
 
 * Local macOS 26.0.1 (`aarch64-apple-darwin20`), R 4.3.1
+* win-builder (R-devel)
 * R-hub v2 (`ubuntu-release`): Ubuntu 26.04.1 LTS (`x86_64-pc-linux-gnu`), R 4.6.2 (release)
 * R-hub v2 (`linux`): Ubuntu 26.04.1 LTS (`x86_64-pc-linux-gnu`), R-devel (2026-12-04 r91029)
 * R-hub v2 (`r-release-macos-arm64`): macOS Tahoe 26.7.2 (`aarch64-apple-darwin23`), R 4.6.2 (release)
@@ -10,9 +11,11 @@
 
 ## R CMD check results
 
-* All six R-hub v2 checks (R 4.6.2 release and R-devel across Linux, macOS arm64, and Windows): `0 errors | 0 warnings | 0 notes` (`149 PASS | 0 FAIL | 0 WARN`).
-* Local `R CMD check --as-cran`: `0 errors | 0 warnings | 1 note` (plus a local R 4.3 timestamp check notice `unable to verify current time`, which passes as `OK` on all R-hub v2 platforms):
-  * `checking CRAN incoming feasibility ... NOTE`: `New submission` (`Maintainer: 'Michael Wild <michael.wild@me.com>'`). This is the initial CRAN submission of `susolisting` (v0.2.0).
+* Local macOS (`R CMD check --as-cran`): `0 errors | 0 warnings | 1 note` (`New submission`).
+* win-builder (R-devel): `0 errors | 0 warnings | 1 note` (`New submission`).
+* All six R-hub v2 checks (R 4.6.2 release and R-devel across Linux, macOS arm64, and Windows): `0 errors | 0 warnings | 0 notes` (`149 PASS | 0 FAIL | 0 WARN`). R-hub v2 does not run CRAN's incoming-feasibility check, so it does not emit the `New submission` NOTE.
+
+* `checking CRAN incoming feasibility ... NOTE`: `New submission` (`Maintainer: 'Michael Wild <michael.wild@me.com>'`). This is the initial CRAN submission of `susolisting` (v0.2.0).
 
 ## Additional notes
 
