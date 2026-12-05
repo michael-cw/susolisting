@@ -11,13 +11,17 @@
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 <!-- badges: end -->
 
-<div align="justify">
+<div data-align="justify">
 
 The Survey Solutions Listing Application forms an integral part of a
 comprehensive toolkit designed to enhance the process of survey
 implementation through [Survey
 Solutions](https://docs.mysurvey.solutions/). This application provides
-valuable tools for enumerating and extracting survey units.
+valuable tools for enumerating and extracting survey units, for hard to
+reach populations and Fragility, Conflict, and Violence (FCV) settings,
+where field activitities should be limited as far as possible. Beyond
+this, the application can also be used for ground-truthing of building
+footprints.
 
 #### Key Features
 
@@ -26,9 +30,11 @@ valuable tools for enumerating and extracting survey units.
     Spatial Sampling
     application](https://github.com/michael-cw/susogrdframe)), you can
     identify and enumerate all visible buildings within specified
-    boundaries on Google Maps or Vantor (Maxar) satellite imagery via
-    [`vantorr`](https://github.com/michael-cw/vantorr). When saving an
-    area, a spatial grid coverage check (`n_grid = 10L` by default)
+    boundaries on Google Maps via
+    [`googleway`](https://cran.r-project.org/package=googleway) or
+    Vantor (Maxar) satellite imagery via
+    [`vantorr`](https://cran.r-project.org/package=vantorr). When saving
+    an area, a spatial grid coverage check (`n_grid = 10L` by default)
     computes the percentage of the polygon covered by building markers
     and flags low-coverage areas (`< 20%`).
 
