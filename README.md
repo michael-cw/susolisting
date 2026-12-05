@@ -8,7 +8,9 @@
 <!-- badges: start -->
 
 [![Lifecycle:
-experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
+stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
+[![CRAN
+status](https://www.r-pkg.org/badges/version/susolisting)](https://CRAN.R-project.org/package=susolisting)
 <!-- badges: end -->
 
 <div data-align="justify">
@@ -84,17 +86,20 @@ when using `provider = "vantor"`.
 
 2.  Install RStudio: <https://posit.co/downloads>
 
-3.  Make sure the `devtools` package is installed, if not install it
-    with:
+3.  Once `susolisting` is available on CRAN, you can install the release
+    version directly as a regular R package:
+
+``` r
+install.packages("susolisting")
+```
+
+4.  Alternatively, to install the development version from GitHub, make
+    sure the `devtools` package is installed and run (CRAN dependencies
+    including `vantorr` and `SurveySolutionsAPIv2` are installed
+    automatically):
 
 ``` r
 install.packages("devtools")
-```
-
-4.  Install `susolisting` from GitHub (CRAN dependencies including
-    `vantorr` and `SurveySolutionsAPIv2` are installed automatically):
-
-``` r
 devtools::install_github("michael-cw/susolisting")
 ```
 

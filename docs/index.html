@@ -94,15 +94,16 @@
 <ol style="list-style-type: decimal">
 <li><p>Install R: <a href="https://CRAN.R-project.org/mirrors.html" class="external-link uri">https://CRAN.R-project.org/mirrors.html</a> (version 4.1.0 or greater)</p></li>
 <li><p>Install RStudio: <a href="https://posit.co/downloads" class="external-link uri">https://posit.co/downloads</a></p></li>
-<li><p>Make sure the <code>devtools</code> package is installed, if not install it with:</p></li>
+<li><p>Once <code>susolisting</code> is available on CRAN, you can install the release version directly as a regular R package:</p></li>
 </ol>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"devtools"</span><span class="op">)</span></span></code></pre></div>
+<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"susolisting"</span><span class="op">)</span></span></code></pre></div>
 <ol start="4" style="list-style-type: decimal">
-<li>Install <code>susolisting</code> from GitHub (CRAN dependencies including <code>vantorr</code> and <code>SurveySolutionsAPIv2</code> are installed automatically):</li>
+<li>Alternatively, to install the development version from GitHub, make sure the <code>devtools</code> package is installed and run (CRAN dependencies including <code>vantorr</code> and <code>SurveySolutionsAPIv2</code> are installed automatically):</li>
 </ol>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu">devtools</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"michael-cw/susolisting"</span><span class="op">)</span></span></code></pre></div>
+<code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"devtools"</span><span class="op">)</span></span>
+<span><span class="fu">devtools</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"michael-cw/susolisting"</span><span class="op">)</span></span></code></pre></div>
 </div>
 <div class="section level2">
 <h2 id="running-the-application-interactively">Running the application interactively<a class="anchor" aria-label="anchor" href="#running-the-application-interactively"></a>
@@ -175,7 +176,8 @@
 <div class="dev-status">
 <h2 data-toc-skip>Dev status</h2>
 <ul class="list-unstyled">
-<li><a href="https://lifecycle.r-lib.org/articles/stages.html#experimental" class="external-link"><img src="https://img.shields.io/badge/lifecycle-experimental-orange.svg" alt="Lifecycle: experimental"></a></li>
+<li><a href="https://lifecycle.r-lib.org/articles/stages.html#stable" class="external-link"><img src="https://img.shields.io/badge/lifecycle-stable-brightgreen.svg" alt="Lifecycle: stable"></a></li>
+<li><a href="https://CRAN.R-project.org/package=susolisting" class="external-link"><img src="https://www.r-pkg.org/badges/version/susolisting" alt="CRAN status"></a></li>
 </ul>
 </div>
 
